@@ -1,0 +1,1428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Bestie ❤️</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Trebuchet MS", Arial, sans-serif;
+            background: #3d0e0e;
+            color: white;
+            background-image: url(bb.jpg);
+            overflow-x: hidden;
+           
+        }
+
+        /* =========================
+           PASSWORD PAGE
+        ========================= */
+
+        #passwordPage {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+             /* background-image: url(bbb.jpg); */
+            
+            
+            
+
+
+            background:
+                radial-gradient(circle at top, #4b172f, transparent 40%),
+                linear-gradient(135deg, #411111, #24101c, #381010);
+        }
+
+        .password-box {
+            width: 90%;
+            max-width: 430px;
+            padding: 40px 25px;
+            border-radius: 25px;
+
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(15px);
+            
+
+            box-shadow:
+                0 0 40px rgba(255, 70, 140, 0.25);
+
+            border: 1px solid rgba(255,255,255,0.15);
+        }
+
+        .profile-circle {
+            width: 145px;
+            height: 145px;
+            margin: auto;
+            border-radius: 50%;
+
+            overflow: hidden;
+
+            border: 5px solid #ff75a8;
+
+            box-shadow:
+                0 0 20px #ff4f91,
+                0 0 50px rgba(255, 79, 145, .4);
+        }
+
+        .profile-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .password-box h1 {
+            margin-top: 25px;
+            font-size: 35px;
+            color: #ff9bc1;
+        }
+
+        .password-box p {
+            margin: 12px 0 25px;
+            color: #ddd;
+        }
+
+        #passwordInput {
+            width: 100%;
+            padding: 15px;
+
+            border: none;
+            outline: none;
+
+            border-radius: 12px;
+
+            background: #fff;
+            color: #222;
+
+            font-size: 17px;
+            text-align: center;
+        }
+
+        .enter-btn {
+            margin-top: 15px;
+            padding: 14px 35px;
+
+            border: none;
+            border-radius: 30px;
+
+            background: linear-gradient(45deg, #ff4388, #ff8fba);
+
+            color: white;
+            font-size: 17px;
+            font-weight: bold;
+
+            cursor: pointer;
+
+            transition: .3s;
+        }
+
+        .enter-btn:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 25px #ff4388;
+        }
+
+        #wrongPassword {
+            color: #ff6b8f;
+            margin-top: 12px;
+            display: none;
+        }
+
+
+        /* =========================
+           MAIN WEBSITE
+        ========================= */
+
+        #website {
+            display: none;
+        }
+
+        /* NAVIGATION */
+
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+
+            padding: 18px 6%;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            background: rgba(39, 16, 16, 0.75);
+            backdrop-filter: blur(10px);
+
+            z-index: 1000;
+        }
+
+        .logo {
+            color: #ff78aa;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+            transition: .3s;
+        }
+
+        nav a:hover {
+            color: #ff78aa;
+        }
+
+
+        /* =========================
+           HERO
+        ========================= */
+
+        .hero {
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+
+            padding: 100px 20px;
+
+            background:
+                linear-gradient(
+                    rgba(78, 24, 24, 0.35),
+                    rgba(0,0,0,.85)
+                ),
+                url("images/birthday.jpg");
+
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero-content {
+            max-width: 850px;
+        }
+
+        .small-title {
+            color: #ff8fb9;
+            font-size: 20px;
+            letter-spacing: 5px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(45px, 8vw, 90px);
+            line-height: 1;
+            margin-bottom: 25px;
+
+            text-shadow:
+                0 0 20px rgba(255, 120, 170, .7);
+        }
+
+        .typing {
+            font-size: 25px;
+            color: #eec408;
+            min-height: 40px;
+        }
+
+        .hero-button {
+            display: inline-block;
+
+            margin-top: 35px;
+
+            padding: 15px 35px;
+
+            background: #ff4f91;
+            color: white;
+
+            border-radius: 30px;
+
+            text-decoration: none;
+            font-weight: bold;
+
+            transition: .3s;
+        }
+
+        .hero-button:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 30px #ff4f91;
+        }
+
+
+        /* =========================
+           GENERAL SECTIONS
+        ========================= */
+
+        section {
+            padding: 90px 7%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #bbb;
+            margin-bottom: 50px;
+        }
+
+
+        /* =========================
+           QUOTES
+        ========================= */
+
+        .quotes {
+            background: #2e0a0a;
+            background-image: url(b2.jpg);
+        }
+
+        .quote-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(auto-fit, minmax(240px, 1fr));
+
+            gap: 25px;
+        }
+
+        .quote-card {
+            min-height: 220px;
+
+            padding: 30px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+
+            border-radius: 20px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(255,80,140,.16),
+                    rgba(255,255,255,.04)
+                );
+
+            border: 1px solid rgba(255,255,255,.1);
+
+            transition: .4s;
+        }
+
+        .quote-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(255,60,130,.2);
+        }
+
+        .quote-card p {
+            font-size: 19px;
+            line-height: 1.7;
+            color: #f7c216;
+        }
+
+
+        /* =========================
+           NETFLIX STYLE
+        ========================= */
+
+        .netflix {
+            background: #290808;
+        }
+
+        .netflix-title {
+            font-size: 35px;
+            margin-bottom: 25px;
+        }
+
+        .netflix-row {
+            display: flex;
+            gap: 18px;
+
+            overflow-x: auto;
+
+            padding-bottom: 20px;
+
+            scrollbar-width: thin;
+        }
+
+        .netflix-card {
+            flex: 0 0 230px;
+            height: 330px;
+
+            position: relative;
+
+            border-radius: 10px;
+
+            overflow: hidden;
+
+            cursor: pointer;
+
+            transition: .4s;
+        }
+
+        .netflix-card:hover {
+            transform: scale(1.08);
+            z-index: 5;
+        }
+
+        .netflix-card img {
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+        }
+
+        .netflix-overlay {
+            position: absolute;
+
+            bottom: 0;
+            left: 0;
+
+            width: 100%;
+
+            padding: 20px;
+
+            background:
+                linear-gradient(
+                    transparent,
+                    rgba(0,0,0,.95)
+                );
+        }
+
+        .netflix-overlay h3 {
+            font-size: 20px;
+        }
+
+        .netflix-overlay p {
+            color: #ddd;
+            margin-top: 5px;
+            font-size: 13px;
+        }
+
+
+        /* =========================
+           MEMORIES
+        ========================= */
+
+        .memories {
+            background: #2c122c;
+        }
+
+        .memory-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 20px;
+        }
+
+        .memory {
+            height: 280px;
+
+            border-radius: 18px;
+
+            overflow: hidden;
+
+            position: relative;
+        }
+
+        .memory img {
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+
+            transition: .5s;
+        }
+
+        .memory:hover img {
+            transform: scale(1.1);
+        }
+
+        .memory-text {
+            position: absolute;
+
+            bottom: 0;
+            left: 0;
+
+            width: 100%;
+
+            padding: 25px;
+
+            background:
+                linear-gradient(
+                    transparent,
+                    rgba(0,0,0,.9)
+                );
+        }
+
+
+        /* =========================
+           LETTER
+        ========================= */
+
+        .letter-section {
+            background:
+                radial-gradient(
+                    circle at center,
+                    #3a1528,
+                    #080808
+                );
+
+            text-align: center;
+           
+
+        }
+
+        .letter {
+            max-width: 800px;
+
+            margin: auto;
+
+            padding: 45px;
+
+            border-radius: 25px;
+
+            background: rgba(255,255,255,.06);
+
+            border: 1px solid rgba(255,255,255,.1);
+
+            box-shadow: 0 0 40px rgba(255,70,140,.1);
+        }
+
+        .letter p {
+            font-size: 20px;
+
+            line-height: 2;
+
+            color: #eee;
+        }
+
+        .signature {
+            margin-top: 30px;
+
+            color: #ff82ad;
+
+            font-size: 25px;
+        }
+
+
+        /* =========================
+           WISHES
+        ========================= */
+
+        .wishes {
+            text-align: center;
+            background: #1a0404;
+            background-image: url(b1.jpg);
+        }
+
+        .wish-box {
+            max-width: 750px;
+            margin: auto;
+
+            font-size: 25px;
+
+            line-height: 1.8;
+
+            color: #f8ce14;
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            padding: 35px;
+
+            text-align: center;
+
+            background: #050505;
+
+            color: #aaa;
+        }
+
+        footer span {
+            color: #ff6c9e;
+        }
+
+
+        /* =========================
+           FLOATING HEARTS
+        ========================= */
+
+        .heart {
+            position: fixed;
+
+            bottom: -20px;
+
+            font-size: 20px;
+
+            animation: floatHeart 6s linear forwards;
+
+            pointer-events: none;
+
+            z-index: 9999;
+        }
+
+        @keyframes floatHeart {
+
+            0% {
+                transform:
+                    translateY(0)
+                    rotate(0deg);
+
+                opacity: 1;
+            }
+
+            100% {
+                transform:
+                    translateY(-110vh)
+                    rotate(360deg);
+
+                opacity: 0;
+            }
+        }
+
+
+        /* =========================
+           RESPONSIVE
+        ========================= */
+
+        @media(max-width: 700px) {
+
+            nav ul {
+                gap: 10px;
+            }
+
+            nav a {
+                font-size: 11px;
+            }
+
+            .logo {
+                font-size: 18px;
+            }
+
+            section {
+                padding: 70px 5%;
+            }
+
+            .memory-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .memory {
+                height: 350px;
+            }
+
+            .letter {
+                padding: 25px;
+            }
+
+            .letter p {
+                font-size: 17px;
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+<!-- =====================================
+     PASSWORD PAGE
+===================================== -->
+
+<div id="passwordPage">
+
+    <div class="password-box">
+
+        <div class="profile-circle">
+
+            <!-- CHANGE THIS PICTURE -->
+            <img src="a.jpg" alt="Bestie">
+
+        </div>
+
+        <h1>For My Bestie ❤️</h1>
+
+        <p>
+            A little surprise is waiting for you...
+        </p>
+
+        <input
+            type="password"
+            id="passwordInput"
+            placeholder="Enter the secret password"
+        >
+
+        <button class="enter-btn" onclick="checkPassword()">
+            Enter ✨
+        </button>
+
+        <p id="wrongPassword">
+            Wrong password... try again 💔
+        </p>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================
+     MAIN WEBSITE
+===================================== -->
+
+<div id="website">
+
+
+<!-- NAVIGATION -->
+
+<nav>
+
+    <div class="logo">
+        M+M❤️
+    </div>
+
+    <ul>
+
+        <li>
+            <a href="#home">Home</a>
+        </li>
+
+        <li>
+            <a href="#quotes">Quotes</a>
+        </li>
+
+        <li>
+            <a href="#memories">Memories</a>
+        </li>
+
+        <li>
+            <a href="#letter">Letter</a>
+        </li>
+
+        <li>
+            <a href="#wishes">Wishes</a>
+        </li>
+
+    </ul>
+
+</nav>
+
+
+
+<!-- =====================================
+     HERO PAGE
+===================================== -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="small-title">
+            TODAY IS YOUR DAY ✨
+        </div>
+
+        <h1>
+            Happy Birthday<br>
+            Meri Noor👭❤️
+        </h1>
+
+        <div class="typing" id="typingText"></div>
+
+        <a href="#quotes" class="hero-button">
+            Open Your Surprise 🎁
+        </a>
+
+    </div>
+
+</section>
+
+
+<section class="netflix">
+
+    <h2 class="netflix-title">
+        Because You're My Favorite Person 🎬
+    </h2>
+
+    <div class="netflix-row">
+
+
+        <div class="netflix-card">
+
+            <img src="b.jpg">
+
+            <div class="netflix-overlay">
+
+                <h3>Our Story</h3>
+
+                <p>
+                    Season 1 • Episode 1
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="netflix-card">
+
+            <img src="g.jpg">
+
+            <div class="netflix-overlay">
+
+                <h3>Crazy Memories</h3>
+
+                <p>
+                    Season 1 • Episode 2
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="netflix-card">
+
+            <img src="bb2.jpg">
+
+            <div class="netflix-overlay">
+
+                <h3>Best Days</h3>
+
+                <p>
+                    Season 1 • Episode 3
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="netflix-card">
+
+            <img src="bb1 (2).jpg">
+
+            <div class="netflix-overlay">
+
+                <h3>Forever Friends</h3>
+
+                <p>
+                    Season 1 • Episode 4
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="netflix-card">
+
+            <img src="e.jpg">
+
+            <div class="netflix-overlay">
+
+                <h3>More Memories</h3>
+
+                <p>
+                    Season 1 • Episode 5
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="netflix-card">
+
+            <img src="a.jpg">
+
+            <div class="netflix-overlay">
+
+                <h3>To Be Continued...</h3>
+
+                <p>
+                    Forever • Together ❤️
+                </p>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+
+
+<!-- =====================================
+     QUOTES
+===================================== -->
+
+<section class="quotes" id="quotes">
+
+    <h2 class="section-title">
+        Words For You 💕
+    </h2>
+
+    <p class="section-subtitle">
+        Because some friendships deserve more than ordinary words.
+    </p>
+
+
+    <div class="quote-grid">
+
+        <div class="quote-card">
+            <p>
+                "A best friend is someone who makes
+                your good moments better and your
+                bad moments easier."
+            </p>
+        </div>
+
+
+        <div class="quote-card">
+            <p>
+                "Some people enter your life as
+                strangers and slowly become
+                a part of your heart."
+            </p>
+        </div>
+
+
+        <div class="quote-card">
+            <p>
+                "Life is beautiful because
+                somewhere along the way,
+                we find people worth keeping."
+            </p>
+        </div>
+
+
+        <div class="quote-card">
+            <p>
+                "No matter how much life changes,
+                I hope our friendship remains
+                one thing that never does."
+            </p>
+        </div>
+
+
+        <div class="quote-card">
+            <p>
+                "Here's to all the memories we have
+                made and all the ones still waiting
+                for us."
+            </p>
+        </div>
+
+
+        <div class="quote-card">
+            <p>
+                "You deserve happiness that stays,
+                dreams that come true,
+                and people who genuinely love you."
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     NETFLIX STYLE
+===================================== -->
+
+
+
+<!-- =====================================
+     MEMORIES
+===================================== -->
+
+<section class="memories" id="memories">
+
+    <h2 class="section-title">
+        Our Little Memories 📸
+    </h2>
+
+    <p class="section-subtitle">
+        Every picture has a story.
+    </p>
+
+
+    <div class="memory-grid">
+
+
+        <div class="memory">
+
+            <img src="a.jpg">
+
+            <div class="memory-text">
+                One beautiful memory ❤️
+            </div>
+
+        </div>
+
+
+
+        <div class="memory">
+
+            <img src="c.jpg">
+
+            <div class="memory-text">
+                One crazy moment 😂
+            </div>
+
+        </div>
+
+
+
+        <div class="memory">
+
+            <img src="d.jpg">
+
+            <div class="memory-text">
+                One unforgettable day ✨
+            </div>
+
+        </div>
+
+
+
+        <div class="memory">
+
+            <img src="f.jpg">
+
+            <div class="memory-text">
+                Always together 💕
+            </div>
+
+        </div>
+
+
+
+        <div class="memory">
+
+            <img src="e.jpg">
+
+            <div class="memory-text">
+                Happiness looks like this 🌸
+            </div>
+
+        </div>
+
+
+
+        <div class="memory">
+
+            <img src="bb2.jpg">
+
+            <div class="memory-text">
+                More memories to come 🥹
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     LETTER
+===================================== -->
+
+<section class="letter-section" id="letter">
+
+    <h2 class="section-title">
+        A Little Letter For Meri Noor👭❤️ 💌
+    </h2>
+
+    <p class="section-subtitle">
+        From someone who is lucky to call you bestie.
+    </p>
+
+
+    <div class="letter">
+
+        <p>
+
+            Dear Bestie,
+
+            <br><br>
+
+            Today isn't just another day.
+            It's the day the world became a
+            little brighter because you were born.
+
+            <br><br>
+
+            I don't know what the future will bring,
+            but I know I want to keep collecting
+            memories with you.
+
+            <br><br>
+
+            Thank you for every laugh,
+            every conversation,
+            every stupid moment,
+            every secret,
+            and every memory.
+
+            <br><br>
+
+            I hope this new chapter of your life
+            brings you everything your heart
+            quietly wishes for.
+
+            <br><br>
+
+            Keep smiling.
+            Keep dreaming.
+            Keep being you.
+
+            <br><br>
+
+            Happy Birthday to my favorite human. ❤️
+
+        </p>
+
+
+        <div class="signature">
+            Forever your bestie 💕
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     WISHES
+===================================== -->
+
+<section class="wishes" id="wishes">
+
+    <h2 class="section-title">
+        My Wishes For You 🌙
+    </h2>
+
+    <div class="wish-box">
+
+        May your life be filled with beautiful
+        surprises.
+
+        <br><br>
+
+        May your dreams become your reality.
+
+        <br><br>
+
+        May you always have reasons to smile.
+
+        <br><br>
+
+        May you meet people who appreciate
+        your heart.
+
+        <br><br>
+
+        May every new year of your life
+        be better than the last.
+
+        <br><br>
+
+        And most importantly...
+
+        <br><br>
+
+        <strong>
+            May you always remember how special
+            you are. ❤️
+        </strong>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     FOOTER
+===================================== -->
+
+<footer>
+
+    Made with ❤️ for my bestie.
+
+    <br><br>
+
+    <span>
+        Happy Birthday 🎂✨
+    </span>
+
+</footer>
+
+
+</div>
+
+
+
+<!-- =====================================
+     JAVASCRIPT
+===================================== -->
+
+<script>
+
+
+/* =========================
+   PASSWORD
+========================= */
+
+function checkPassword() {
+
+    const password =
+        document.getElementById("passwordInput").value;
+
+    const correctPassword = "bestie123";
+
+    if (password === correctPassword) {
+
+        document.getElementById("passwordPage").style.display = "none";
+
+        document.getElementById("website").style.display = "block";
+
+        startTyping();
+
+        createHearts();
+
+    } else {
+
+        document.getElementById("wrongPassword").style.display = "block";
+
+    }
+
+}
+
+
+
+/* ENTER KEY */
+
+document
+    .getElementById("passwordInput")
+    .addEventListener("keydown", function(event) {
+
+        if (event.key === "Enter") {
+
+            checkPassword();
+
+        }
+
+    });
+
+
+
+/* =========================
+   TYPING ANIMATION
+========================= */
+
+const messages = [
+
+    "You are not just my best friend... ❤️",
+
+    "You are one of my favorite parts of life. ✨",
+
+    "Thank you for being you. 💕",
+
+    "Today we celebrate YOU! 🎂",
+
+    "Happy Birthday, Bestie! 🥳"
+
+];
+
+let messageIndex = 0;
+
+let letterIndex = 0;
+
+let deleting = false;
+
+
+function startTyping() {
+
+    type();
+
+}
+
+
+function type() {
+
+    const element =
+        document.getElementById("typingText");
+
+    const currentMessage =
+        messages[messageIndex];
+
+
+    if (!deleting) {
+
+        element.textContent =
+            currentMessage.substring(
+                0,
+                letterIndex + 1
+            );
+
+        letterIndex++;
+
+
+        if (letterIndex === currentMessage.length) {
+
+            deleting = true;
+
+            setTimeout(type, 1800);
+
+            return;
+
+        }
+
+    } else {
+
+        element.textContent =
+            currentMessage.substring(
+                0,
+                letterIndex - 1
+            );
+
+        letterIndex--;
+
+
+        if (letterIndex === 0) {
+
+            deleting = false;
+
+            messageIndex++;
+
+            if (messageIndex >= messages.length) {
+
+                messageIndex = 0;
+
+            }
+
+        }
+
+    }
+
+
+    setTimeout(
+        type,
+        deleting ? 40 : 80
+    );
+
+}
+
+
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+function createHeart() {
+
+    const heart =
+        document.createElement("div");
+
+    heart.className = "heart";
+
+    const hearts = [
+        "❤️",
+        "💕",
+        "💗",
+        "💖",
+        "💓",
+        "✨"
+    ];
+
+    heart.innerHTML =
+        hearts[
+            Math.floor(
+                Math.random() * hearts.length
+            )
+        ];
+
+    heart.style.left =
+        Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+        (15 + Math.random() * 20) + "px";
+
+    heart.style.animationDuration =
+        (4 + Math.random() * 4) + "s";
+
+
+    document.body.appendChild(heart);
+
+
+    setTimeout(function() {
+
+        heart.remove();
+
+    }, 8000);
+
+}
+
+
+function createHearts() {
+
+    setInterval(createHeart, 700);
+
+}
+
+
+</script>
+
+</body>
+</html>
